@@ -1,1 +1,1 @@
-# ViceRadio
+assets/logo.png
